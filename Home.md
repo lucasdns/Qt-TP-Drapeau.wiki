@@ -9,4 +9,3 @@ de boutons. Sur chaque bouton est écrit un nom d’un pays. L’appui sur
 un bouton affiche une boite de dialogue qui montre le drapeau de ce pays.
 Afin de réaliser cette application, nous allons utilisé principalement les classes
 suivantes : QPushButton, QLabel, QHBoxLayout, QVBoxLayout, ...
-La Figure 1 représente le résultat attendu de cette application
