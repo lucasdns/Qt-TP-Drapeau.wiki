@@ -1,9 +1,13 @@
 ## Objectif du TP
 
-Dans ce TP, nous allons construire notre première application en utilisant
-la bibliothèque QT. L’application consiste à apprendre les noms des pays
-qui ont des drapeaux tricolores. Pour cela, l’utilisateur dispose d’une grille
-de boutons. Sur chaque bouton est écrit un nom d’un pays. L’appui sur
-un bouton affiche une boite de dialogue qui montre le drapeau de ce pays.
-Afin de réaliser cette application, nous allons utilisé principalement les classes
-suivantes : QPushButton, QLabel, QHBoxLayout, QVBoxLayout, ...
+Le but de ce Tp est de crée une application bancaire;
+Dans un premier temps nous avons crée le programme d'identification, dans un second temps le programme de gestion de compte.
+
+## Comment utiliser l'application ?
+
+Après avoir lancé le programme sur QT "voir rubrique comment lancer le programme" vous arrivez sur la page d'identification, il va donc falloir vous identifier.
+
+Identifiant (à taper avec le clavier) : 1111111111
+Mots de passe (à taper avec le pavé numerique de l'application): 1234
+
+Ensuite vous arrivez sur la gestion du compte bancaire, toute les infos utiles y sont renseignés.
