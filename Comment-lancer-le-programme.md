@@ -4,5 +4,5 @@
 2. Extraire le code
 3. Ouvrir QT
 4. Ouvrir un nouveau projet sur QT
-5. Aller dans le dossier du code "Qt-TP3", puis ouvrir le dossier "tp1", puis double cliquer sur "final.pro"
+5. Aller dans le dossier du code "Qt-TP-Drapeau-master", puis ouvrir le dossier "untitled3", puis double cliquer sur "untitled3.pro"
 6. Excecuter le programme
