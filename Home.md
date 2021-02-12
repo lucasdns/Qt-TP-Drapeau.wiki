@@ -1,5 +1,3 @@
-# QT TP Drapeau
-
 ## Objectif du TP
 
 Dans ce TP, nous allons construire notre première application en utilisant
