@@ -1,6 +1,6 @@
 # QT TP Drapeau
 
-## # Objectif du TP
+## Objectif du TP
 
 Dans ce TP, nous allons construire notre première application en utilisant
 la bibliothèque QT. L’application consiste à apprendre les noms des pays
